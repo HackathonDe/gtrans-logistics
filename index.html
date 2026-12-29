@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en-KE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>G-TRANS Logistics Ltd | Transport and distribution across Kenya</title>
+  <meta name="description" content="Reliable goods transport and distribution for supermarkets, wholesalers and businesses across Kenya. Request a quotation online or on WhatsApp.">
+  <meta name="theme-color" content="#061638">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="G-TRANS Logistics Ltd | Transport and distribution across Kenya">
+  <meta property="og:description" content="Reliable goods transport and distribution for supermarkets, wholesalers and businesses across Kenya. Request a quotation online or on WhatsApp.">
+  <meta property="og:image" content="brand/og.jpg">
+  <link rel="icon" href="brand/icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-bar">
+      <a class="logo" href="index.html"><img src="brand/logo.png" alt="G-TRANS Logistics Ltd, home" width="720" height="247"></a>
+      <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+        <svg class="icon icon-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <nav class="nav" id="menu" aria-label="Main">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="coverage.html">Coverage</a>
+        <a href="clients.html">Clients</a>
+        <a href="fleet.html">Fleet</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="news.html">News</a>
+        <a href="contact.html">Contact</a>
+        <a href="track.html">Track</a>
+        <a class="btn btn-orange btn-small" href="quote.html">Get a Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Banner -->
+    <section class="hero">
+      <img class="hero-image" src="images/fleet-yard.jpg" alt="" width="1600" height="943" fetchpriority="high">
+      <div class="container hero-grid">
+        <div>
+          <p class="hero-label" data-content="hero.eyebrow">Your trusted logistics partner</p>
+          <h1 data-content="hero.title">Moving Goods. Connecting Kenya.</h1>
+          <p class="hero-text" data-content="hero.text">Reliable, efficient and timely transport solutions connecting businesses, supermarkets and communities across Kenya. From local distribution to regional deliveries, we keep your business moving.</p>
+          <div class="buttons">
+            <a class="btn btn-orange" href="services.html">Explore Our Services</a>
+            <a class="btn btn-ghost" href="quote.html">Request a Quote</a>
+          </div>
+        </div>
+        <div class="glass">
+          <h2>Request transport</h2>
+          <p>Get a personalised quotation.</p>
+        <form class="form quote-form" action="/api/inquiry" method="post">
+          <label>Full name <input name="full_name" autocomplete="name" maxlength="150" required></label>
+          <label>Company name <small>(optional)</small> <input name="company_name" autocomplete="organization" maxlength="150"></label>
+          <label class="wide">Phone number <input name="phone" type="tel" autocomplete="tel" maxlength="20" required></label>
+          <label>Pickup location <input name="pickup" maxlength="150" required></label>
+          <label>Delivery destination <input name="destination" maxlength="150" required></label>
+          <label class="wide">Type of goods <input name="goods_type" maxlength="150" required></label>
+          <div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+          <button class="btn btn-orange wide" type="submit">Request a Quote</button>
+        </form>
+        </div>
+      </div>
+    </section>
+
+    <section class="features" aria-label="Why G-TRANS">
+      <ul class="container">
+        <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 17V6H2v11h2m5 0h6m-1-8h4l4 4v4h-2"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg> Reliable transport</li>
+        <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg> Timely delivery</li>
+        <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6l8-3Zm-3.5 9 2.5 2.5 4.5-5"/></svg> Cargo safety</li>
+        <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg> Kenya-wide coverage</li>
+      </ul>
+    </section>
+
+    <!-- Services -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><h2>Keeping your business moving</h2><p>Transport for a single load, a branch network or a standing weekly schedule.</p></div>
+        <div class="cards">
+          <a class="card service-card" href="services.html#local">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 17V6H2v11h2m5 0h6m-1-8h4l4 4v4h-2"/><circle cx="6.5" cy="17.5" r="2.5"/><circle cx="17.5" cy="17.5" r="2.5"/></svg>
+            <h3>Local Goods Transportation</h3>
+            <p data-content="services.local">Efficient movement of goods within Nairobi and its surrounding areas, supporting businesses with their daily distribution needs.</p>
+            <span>Learn more</span>
+          </a>
+          <a class="card service-card" href="services.html#retail">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/><path d="M2 3h3l2.6 12h11L21 7H6"/></svg>
+            <h3>Supermarket &amp; Retail Distribution</h3>
+            <p data-content="services.retail">Reliable stock transportation and replenishment services for supermarkets, wholesalers and retail businesses.</p>
+            <span>Learn more</span>
+          </a>
+          <a class="card service-card" href="services.html#regional">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg>
+            <h3>Regional Goods Transportation</h3>
+            <p data-content="services.regional">Connecting Nairobi to Mombasa, Central Kenya, Western Kenya, Nyanza and other regional destinations.</p>
+            <span>Learn more</span>
+          </a>
+          <a class="card service-card" href="services.html#corporate">
+            <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 21V4h10v17M14 9h6v12M2 21h20M8 8h2m-2 4h2m-2 4h2m7-3h0m0 4h0"/></svg>
+            <h3>Corporate Logistics Solutions</h3>
+            <p data-content="services.corporate">Customised transportation arrangements for businesses requiring regular and scheduled goods movement.</p>
+            <span>Learn more</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Coverage -->
+    <section class="section dark">
+      <div class="container">
+        <div class="section-head"><h2>Connecting businesses across Kenya</h2><p>Choose a region to see its estimated delivery time.</p></div>
+        <div class="coverage">
+        <div class="map" aria-hidden="true"></div>
+        <div>
+          <details class="region" name="region" data-region="nairobi">
+            <summary>Nairobi and environs <span data-content="coverage.nairobi">Same day, confirmed on booking</span></summary>
+            <div>
+              <p>City distribution across Nairobi and nearby towns.</p>
+              <a class="btn btn-orange btn-small" href="quote.html?to=Nairobi%20and%20environs">Request a quotation</a>
+            </div>
+          </details>
+          <details class="region" name="region" data-region="coastal" open>
+            <summary>Coastal Region <span data-content="coverage.coastal">Within 24 hours</span></summary>
+            <div>
+              <p>Mombasa, Kilifi, Kwale, Lamu, Tana River and Taita Taveta.</p>
+              <p>Nairobi to Mombasa: <span data-content="coverage.mombasa">Within 24 hours</span></p>
+              <a class="btn btn-orange btn-small" href="quote.html?to=Coastal%20Region">Request a quotation</a>
+            </div>
+          </details>
+          <details class="region" name="region" data-region="central">
+            <summary>Central Region <span data-content="coverage.central">Within 48 hours</span></summary>
+            <div>
+              <p>Kiambu, Murang'a, Nyeri, Kirinyaga and Nyandarua.</p>
+              <a class="btn btn-orange btn-small" href="quote.html?to=Central%20Region">Request a quotation</a>
+            </div>
+          </details>
+          <details class="region" name="region" data-region="western">
+            <summary>Western Region <span data-content="coverage.western">48–72 hours</span></summary>
+            <div>
+              <p>Kakamega, Bungoma, Busia and Vihiga.</p>
+              <a class="btn btn-orange btn-small" href="quote.html?to=Western%20Region">Request a quotation</a>
+            </div>
+          </details>
+          <details class="region" name="region" data-region="nyanza">
+            <summary>Nyanza Region <span data-content="coverage.nyanza">Confirmed with your quotation</span></summary>
+            <div>
+              <p>Kisumu, Siaya, Homa Bay, Migori, Kisii and Nyamira.</p>
+              <a class="btn btn-orange btn-small" href="quote.html?to=Nyanza%20Region">Request a quotation</a>
+            </div>
+          </details>
+          <p>Delivering somewhere else in Kenya? <a href="contact.html">Ask us about your route</a>.</p>
+        </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head"><h2>How we work</h2></div>
+        <ol class="steps">
+          <li><h3>Request a quotation</h3><p>Send your transport requirements through the website or WhatsApp.</p></li>
+          <li><h3>Planning and confirmation</h3><p>We review your cargo, destination and delivery needs, then confirm the price.</p></li>
+          <li><h3>Cargo collection</h3><p>Our team collects your goods and prepares them for the road.</p></li>
+          <li><h3>Transport and delivery</h3><p>Your goods travel to the agreed destination, with a code to track them.</p></li>
+          <li><h3>Delivery confirmation</h3><p>You receive confirmation once the goods are handed over.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Clients -->
+    <section class="section grey">
+      <div class="container section-head-wrap">
+        <div class="section-head"><h2>Trusted by leading retail businesses</h2><p>Supporting Kenya's retail industry through dependable transport and distribution.</p></div>
+      </div>
+      <div class="carousel">
+        <ul data-clients>
+          <li>Quickmart</li>
+          <li>Naivas</li>
+          <li>Magunas</li>
+          <li>Skymart</li>
+          <li>Cleanshelf</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Leadership -->
+    <section class="section">
+      <div class="container">
+        <div class="leader">
+          <img class="square" src="images/ceo.jpg" alt="The Chief Executive Officer of G-TRANS Logistics Ltd" width="960" height="1280" loading="lazy">
+          <div>
+            <h2>Leadership That Drives Progress</h2>
+            <p class="leader-text" data-content="leadership.text">At G-TRANS Logistics Ltd, our commitment goes beyond moving goods. We are dedicated to building lasting business relationships through reliability, efficiency and customer-focused logistics solutions.
+
+Our vision is to support businesses across Kenya by providing dependable transportation services that contribute to their growth and success.</p>
+            <p class="leader-name" data-optional hidden><span data-content="leadership.ceo_name"></span></p>
+            <p class="leader-role">Chief Executive Officer, G-TRANS Logistics Ltd</p>
+            <a class="btn btn-outline" href="about.html">About the company</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="container cta-wrap">
+      <div class="cta">
+        <div><h2>Ready to move your goods?</h2><p>Tell us what you need to transport and we will prepare a quotation.</p></div>
+        <a class="btn btn-navy" href="quote.html">Request a Quote</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img src="brand/logo.png" alt="G-TRANS Logistics Ltd" width="200" height="69">
+        <p>Transport and distribution for businesses across Kenya.</p>
+      </div>
+      <nav aria-label="Quick links">
+        <h2>Quick links</h2>
+        <ul>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="coverage.html">Coverage areas</a></li>
+          <li><a href="clients.html">Our clients</a></li>
+          <li><a href="fleet.html">Our fleet</a></li>
+          <li><a href="news.html">News &amp; insights</a></li>
+          <li><a href="track.html">Track a delivery</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Services">
+        <h2>Services</h2>
+        <ul>
+          <li><a href="services.html#local">Local Goods Transportation</a></li>
+          <li><a href="services.html#retail">Supermarket &amp; Retail Distribution</a></li>
+          <li><a href="services.html#regional">Regional Goods Transportation</a></li>
+          <li><a href="services.html#corporate">Corporate Logistics Solutions</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="tel:+254717875086">0717 875 086</a><br>Phone and WhatsApp</li>
+          <li data-optional hidden><a data-content="contact.email" data-as="email" href="#"></a></li>
+          <li data-optional hidden><span class="pre-line" data-content="contact.address"></span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-line">
+      <div class="container footer-bottom">
+        <span>&copy; <span data-year>2027</span> G-TRANS Logistics Ltd. All Rights Reserved.</span>
+        <nav aria-label="Legal"><a href="privacy.html">Privacy Policy</a> <a href="terms.html">Terms &amp; Conditions</a></nav>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating">
+    <button class="to-top" type="button" aria-label="Back to top" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5m-7 7 7-7 7 7"/></svg></button>
+    <a class="chat" href="https://wa.me/254717875086?text=Hello%20G-TRANS%20Logistics%2C%20I%20would%20like%20to%20enquire%20about%20your%20transport%20services." target="_blank" rel="noopener" aria-label="Chat on WhatsApp, 0717 875 086"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.9 11.9 0 0 0 1.7 17.8L0 24l6.3-1.7A11.9 11.9 0 0 0 20.5 3.5ZM12 21.8a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.9 9.9 0 1 1 12 21.8Zm5.4-7.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.2-.8 1-.9 1.1-.3.2-.6.1a8.1 8.1 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7.6-.1 1.8-.7 2-1.4s.3-1.3.2-1.4-.3-.2-.6-.4Z"/></svg></a>
+  </div>
+
+  <script src="js/kenya-map.js"></script>
+  <script src="js/local-store.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en-KE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Track a delivery | G-TRANS Logistics Ltd</title>
+  <meta name="description" content="Follow your G-TRANS Logistics delivery with its tracking code.">
+  <meta name="theme-color" content="#061638">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Track a delivery | G-TRANS Logistics Ltd">
+  <meta property="og:description" content="Follow your G-TRANS Logistics delivery with its tracking code.">
+  <meta property="og:image" content="brand/og.jpg">
+  <link rel="icon" href="brand/icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-bar">
+      <a class="logo" href="index.html"><img src="brand/logo.png" alt="G-TRANS Logistics Ltd, home" width="720" height="247"></a>
+      <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+        <svg class="icon icon-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <nav class="nav" id="menu" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="coverage.html">Coverage</a>
+        <a href="clients.html">Clients</a>
+        <a href="fleet.html">Fleet</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="news.html">News</a>
+        <a href="contact.html">Contact</a>
+        <a href="track.html" aria-current="page">Track</a>
+        <a class="btn btn-orange btn-small" href="quote.html">Get a Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <h1>Track your delivery</h1>
+        <p>Enter the 12-character tracking code we sent you.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container narrow">
+        <form class="track-form">
+          <label>Tracking code <input name="code" maxlength="20" autocomplete="off" required></label>
+          <button class="btn btn-blue" type="submit">Track delivery</button>
+        </form>
+        <div id="track-result" aria-live="polite"></div>
+        <template id="feedback-template">
+          <div id="feedback">
+            <h3>How did we do?</h3>
+            <form class="form">
+              <input type="hidden" name="code">
+              <label class="wide">Rating
+                <select name="rating" required>
+                  <option value="">Choose a rating</option>
+                  <option value="5">5, excellent</option>
+                  <option value="4">4, good</option>
+                  <option value="3">3, fair</option>
+                  <option value="2">2, poor</option>
+                  <option value="1">1, very poor</option>
+                </select>
+              </label>
+              <label class="wide">Comment <small>(optional)</small> <textarea name="comment" rows="3" maxlength="1000"></textarea></label>
+              <button class="btn btn-blue wide" type="submit">Send feedback</button>
+            </form>
+          </div>
+        </template>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img src="brand/logo.png" alt="G-TRANS Logistics Ltd" width="200" height="69">
+        <p>Transport and distribution for businesses across Kenya.</p>
+      </div>
+      <nav aria-label="Quick links">
+        <h2>Quick links</h2>
+        <ul>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="coverage.html">Coverage areas</a></li>
+          <li><a href="clients.html">Our clients</a></li>
+          <li><a href="fleet.html">Our fleet</a></li>
+          <li><a href="news.html">News &amp; insights</a></li>
+          <li><a href="track.html">Track a delivery</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Services">
+        <h2>Services</h2>
+        <ul>
+          <li><a href="services.html#local">Local Goods Transportation</a></li>
+          <li><a href="services.html#retail">Supermarket &amp; Retail Distribution</a></li>
+          <li><a href="services.html#regional">Regional Goods Transportation</a></li>
+          <li><a href="services.html#corporate">Corporate Logistics Solutions</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="tel:+254717875086">0717 875 086</a><br>Phone and WhatsApp</li>
+          <li data-optional hidden><a data-content="contact.email" data-as="email" href="#"></a></li>
+          <li data-optional hidden><span class="pre-line" data-content="contact.address"></span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-line">
+      <div class="container footer-bottom">
+        <span>&copy; <span data-year>2027</span> G-TRANS Logistics Ltd. All Rights Reserved.</span>
+        <nav aria-label="Legal"><a href="privacy.html">Privacy Policy</a> <a href="terms.html">Terms &amp; Conditions</a></nav>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating">
+    <button class="to-top" type="button" aria-label="Back to top" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5m-7 7 7-7 7 7"/></svg></button>
+    <a class="chat" href="https://wa.me/254717875086?text=Hello%20G-TRANS%20Logistics%2C%20I%20would%20like%20to%20enquire%20about%20your%20transport%20services." target="_blank" rel="noopener" aria-label="Chat on WhatsApp, 0717 875 086"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.9 11.9 0 0 0 1.7 17.8L0 24l6.3-1.7A11.9 11.9 0 0 0 20.5 3.5ZM12 21.8a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.9 9.9 0 1 1 12 21.8Zm5.4-7.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.2-.8 1-.9 1.1-.3.2-.6.1a8.1 8.1 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7.6-.1 1.8-.7 2-1.4s.3-1.3.2-1.4-.3-.2-.6-.4Z"/></svg></a>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

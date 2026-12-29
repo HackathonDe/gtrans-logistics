@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en-KE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Admin | G-TRANS Logistics Ltd</title>
+  <meta name="robots" content="noindex, nofollow">
+  <link rel="icon" href="brand/icon.png">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/admin.css">
+</head>
+<body class="admin">
+
+  <!-- ========== Login ========== -->
+  <main class="login" id="login" hidden>
+    <img src="brand/logo.png" alt="G-TRANS Logistics Ltd" width="240" height="82">
+    <form class="card form one" id="login-form">
+      <h1>Admin login</h1>
+      <p id="login-note" class="muted"></p>
+      <div id="login-email" class="stack">
+        <label>Email <input name="email" type="email" autocomplete="username" required></label>
+        <label>Password <input name="password" type="password" autocomplete="current-password" required></label>
+      </div>
+      <label id="login-demo" hidden>Preview as <select name="demo" disabled></select></label>
+      <button class="btn btn-blue" type="submit">Sign in</button>
+    </form>
+  </main>
+
+  <!-- ========== Admin ========== -->
+  <div id="app" hidden>
+    <aside class="side">
+      <img src="brand/logo.png" alt="G-TRANS Logistics Ltd" width="150" height="52">
+      <nav aria-label="Admin">
+        <button type="button" data-tab="inquiries">Website forms <span class="count" id="new-count" hidden></span></button>
+        <button type="button" data-tab="clients">Clients</button>
+        <a href="/admin" id="full-system">Full system</a>
+        <a href="index.html">View website</a>
+      </nav>
+      <div class="who"><b id="who-name"></b><span id="who-role"></span><button type="button" id="logout">Sign out</button></div>
+    </aside>
+
+    <main class="work">
+      <p class="demo-note" id="demo-note" hidden>Local preview with fictional records. Changes disappear when the server restarts.</p>
+      <div class="title"><div><h1 id="heading"></h1><p class="muted" id="summary"></p></div><button class="btn btn-blue" type="button" id="add-client">Add client</button></div>
+      <div class="tools">
+        <input id="search" type="search" placeholder="Search name, phone, email or place" aria-label="Search">
+        <select id="filter" aria-label="Status"></select>
+      </div>
+      <div class="table-box"><table class="table"><thead id="thead"></thead><tbody id="tbody"></tbody></table><p class="empty" id="empty" hidden></p></div>
+    </main>
+  </div>
+
+  <!-- ========== Details window ========== -->
+  <dialog id="details" aria-labelledby="details-title">
+    <div class="details-top"><h2 id="details-title"></h2><button type="button" class="close" id="close" aria-label="Close">&times;</button></div>
+    <div id="details-body"></div>
+  </dialog>
+
+  <p class="toast" id="toast" role="status" hidden></p>
+  <noscript><p class="empty">Please turn on JavaScript to use the admin page.</p></noscript>
+  <script src="js/local-store.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>

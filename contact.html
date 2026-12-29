@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en-KE">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact us | G-TRANS Logistics Ltd</title>
+  <meta name="description" content="Call or WhatsApp G-TRANS Logistics on 0717 875 086, or send an inquiry online.">
+  <meta name="theme-color" content="#061638">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Contact us | G-TRANS Logistics Ltd">
+  <meta property="og:description" content="Call or WhatsApp G-TRANS Logistics on 0717 875 086, or send an inquiry online.">
+  <meta property="og:image" content="brand/og.jpg">
+  <link rel="icon" href="brand/icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="header-bar">
+      <a class="logo" href="index.html"><img src="brand/logo.png" alt="G-TRANS Logistics Ltd, home" width="720" height="247"></a>
+      <button class="menu-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="menu">
+        <svg class="icon icon-open" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+        <svg class="icon icon-close" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+      </button>
+      <nav class="nav" id="menu" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="coverage.html">Coverage</a>
+        <a href="clients.html">Clients</a>
+        <a href="fleet.html">Fleet</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="news.html">News</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+        <a href="track.html">Track</a>
+        <a class="btn btn-orange btn-small" href="quote.html">Get a Quote</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-head">
+      <div class="container">
+        <h1>Talk to us</h1>
+        <p>Call, send a WhatsApp message or use the form.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <ul class="contact-list">
+          <li><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg><div><b>Phone</b><a href="tel:+254717875086">0717 875 086</a></div></li>
+          <li><svg class="icon" style="fill: currentColor; stroke: none" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.9 11.9 0 0 0 1.7 17.8L0 24l6.3-1.7A11.9 11.9 0 0 0 20.5 3.5ZM12 21.8a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.9 9.9 0 1 1 12 21.8Zm5.4-7.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.2-.8 1-.9 1.1-.3.2-.6.1a8.1 8.1 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7.6-.1 1.8-.7 2-1.4s.3-1.3.2-1.4-.3-.2-.6-.4Z"/></svg><div><b>WhatsApp</b><a href="https://wa.me/254717875086?text=Hello%20G-TRANS%20Logistics%2C%20I%20would%20like%20to%20enquire%20about%20your%20transport%20services." target="_blank" rel="noopener">Start a chat</a></div></li>
+          <li data-optional hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg><div><b>Email</b><a data-content="contact.email" data-as="email" href="#"></a></div></li>
+          <li data-optional hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.2 7-12a7 7 0 0 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="9" r="2.5"/></svg><div><b>Office</b><span class="pre-line" data-content="contact.address"></span></div></li>
+          <li data-optional hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><div><b>Hours</b><span class="pre-line" data-content="contact.hours"></span></div></li>
+        </ul>
+        <div class="card grey">
+          <h2>Send an inquiry</h2>
+        <form class="form quote-form" action="/api/inquiry" method="post">
+          <label>Full name <input name="full_name" autocomplete="name" maxlength="150" required></label>
+          <label>Company name <small>(optional)</small> <input name="company_name" autocomplete="organization" maxlength="150"></label>
+          <label>Phone number <input name="phone" type="tel" autocomplete="tel" maxlength="20" required></label>
+          <label>Email address <small>(optional)</small> <input name="email" type="email" autocomplete="email" maxlength="150"></label>
+          <label>Pickup location <input name="pickup" maxlength="150" required></label>
+          <label>Delivery destination <input name="destination" maxlength="150" required></label>
+          <label>Type of goods <input name="goods_type" maxlength="150" required></label>
+          <label>Estimated cargo weight <small>(optional)</small> <input name="weight" placeholder="For example, 5 tonnes" maxlength="60"></label>
+          <label>Preferred pickup date <small>(optional)</small> <input name="pickup_date" type="date"></label>
+          <label>Service required <small>(optional)</small>
+            <select name="service">
+              <option value="">Not sure yet</option>
+              <option>Local distribution</option>
+              <option>Supermarket &amp; retail distribution</option>
+              <option>Regional transportation</option>
+              <option>Corporate logistics</option>
+            </select>
+          </label>
+          <label class="wide">Additional requirements <small>(optional)</small> <textarea name="requirements" rows="4" maxlength="2000"></textarea></label>
+          <div class="trap" aria-hidden="true"><label>Website <input name="website" tabindex="-1" autocomplete="off"></label></div>
+          <button class="btn btn-orange wide" type="submit">Request a Quote</button>
+        </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <img src="brand/logo.png" alt="G-TRANS Logistics Ltd" width="200" height="69">
+        <p>Transport and distribution for businesses across Kenya.</p>
+      </div>
+      <nav aria-label="Quick links">
+        <h2>Quick links</h2>
+        <ul>
+          <li><a href="about.html">About us</a></li>
+          <li><a href="coverage.html">Coverage areas</a></li>
+          <li><a href="clients.html">Our clients</a></li>
+          <li><a href="fleet.html">Our fleet</a></li>
+          <li><a href="news.html">News &amp; insights</a></li>
+          <li><a href="track.html">Track a delivery</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Services">
+        <h2>Services</h2>
+        <ul>
+          <li><a href="services.html#local">Local Goods Transportation</a></li>
+          <li><a href="services.html#retail">Supermarket &amp; Retail Distribution</a></li>
+          <li><a href="services.html#regional">Regional Goods Transportation</a></li>
+          <li><a href="services.html#corporate">Corporate Logistics Solutions</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Contact</h2>
+        <ul>
+          <li><a href="tel:+254717875086">0717 875 086</a><br>Phone and WhatsApp</li>
+          <li data-optional hidden><a data-content="contact.email" data-as="email" href="#"></a></li>
+          <li data-optional hidden><span class="pre-line" data-content="contact.address"></span></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-line">
+      <div class="container footer-bottom">
+        <span>&copy; <span data-year>2027</span> G-TRANS Logistics Ltd. All Rights Reserved.</span>
+        <nav aria-label="Legal"><a href="privacy.html">Privacy Policy</a> <a href="terms.html">Terms &amp; Conditions</a></nav>
+      </div>
+    </div>
+  </footer>
+
+  <div class="floating">
+    <button class="to-top" type="button" aria-label="Back to top" hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20V5m-7 7 7-7 7 7"/></svg></button>
+    <a class="chat" href="https://wa.me/254717875086?text=Hello%20G-TRANS%20Logistics%2C%20I%20would%20like%20to%20enquire%20about%20your%20transport%20services." target="_blank" rel="noopener" aria-label="Chat on WhatsApp, 0717 875 086"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.5 3.5A11.9 11.9 0 0 0 1.7 17.8L0 24l6.3-1.7A11.9 11.9 0 0 0 20.5 3.5ZM12 21.8a9.9 9.9 0 0 1-5-1.4l-.4-.2-3.7 1 1-3.6-.2-.4A9.9 9.9 0 1 1 12 21.8Zm5.4-7.4c-.3-.1-1.8-.9-2-1s-.5-.1-.7.2-.8 1-.9 1.1-.3.2-.6.1a8.1 8.1 0 0 1-4-3.5c-.3-.5.3-.5.9-1.6.1-.2 0-.4 0-.5l-.9-2.2c-.2-.6-.5-.5-.7-.5h-.6a1.1 1.1 0 0 0-.8.4 3.4 3.4 0 0 0-1 2.5 5.9 5.9 0 0 0 1.2 3.1 13.5 13.5 0 0 0 5.2 4.6c1.9.8 2.7.9 3.6.7.6-.1 1.8-.7 2-1.4s.3-1.3.2-1.4-.3-.2-.6-.4Z"/></svg></a>
+  </div>
+
+  <script src="js/local-store.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
